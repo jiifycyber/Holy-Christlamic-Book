@@ -2005,7 +2005,7 @@
     {
       "position": 81,
       "code": "ENO1",
-      "name": "The Book of Enoch (Provisional)",
+      "name": "The Book of Enoch",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
@@ -2121,7 +2121,7 @@
     {
       "position": 82,
       "code": "JUB",
-      "name": "The Book of Jubilees (Provisional)",
+      "name": "The Book of Jubilees",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
@@ -2179,7 +2179,7 @@
     {
       "position": 83,
       "code": "MEQ1",
-      "name": "1 Meqabyan (Provisional)",
+      "name": "1 Meqabyan",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
@@ -2223,7 +2223,7 @@
     {
       "position": 84,
       "code": "MEQ2",
-      "name": "2 Meqabyan (Provisional)",
+      "name": "2 Meqabyan",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
@@ -2252,7 +2252,7 @@
     {
       "position": 85,
       "code": "MEQ3",
-      "name": "3 Meqabyan (Provisional)",
+      "name": "3 Meqabyan",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
@@ -2270,7 +2270,7 @@
     {
       "position": 86,
       "code": "BAR4",
-      "name": "4 Baruch (Provisional)",
+      "name": "4 Baruch",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
@@ -2287,7 +2287,7 @@
     {
       "position": 87,
       "code": "PS151",
-      "name": "Psalm 151 (Provisional)",
+      "name": "Psalm 151",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         151
@@ -2296,7 +2296,7 @@
     {
       "position": 88,
       "code": "JOSIP",
-      "name": "Josippon (Unverified English Research Edition)",
+      "name": "Josippon", "edition_notice": "Unverified English Research Edition",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
@@ -2492,7 +2492,7 @@
     {
       "position": 89,
       "code": "STZ",
-      "name": "Sirate Tsion (Original Geez - Research Edition)",
+      "name": "Sirate Tsion", "edition_notice": "Original Geez - Research Edition",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
@@ -2572,7 +2572,7 @@
     {
       "position": 90,
       "code": "TEEZ",
-      "name": "Teezaz (Provisional)",
+      "name": "Teezaz",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
@@ -2652,7 +2652,7 @@
     {
       "position": 91,
       "code": "GITZ",
-      "name": "Gitzew (Gessew) (Provisional)",
+      "name": "Gitzew (Gessew)",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
@@ -2717,7 +2717,7 @@
     {
       "position": 92,
       "code": "ABT",
-      "name": "Abtilis (Original Geez - Research Edition)",
+      "name": "Abtilis", "edition_notice": "Original Geez - Research Edition",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
@@ -2808,7 +2808,7 @@
     {
       "position": 93,
       "code": "COV1",
-      "name": "First Book of Covenant (Original Geez - Research Edition)",
+      "name": "First Book of Covenant", "edition_notice": "Original Geez - Research Edition",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
@@ -2876,7 +2876,7 @@
     {
       "position": 94,
       "code": "COV2",
-      "name": "Second Book of Covenant (Unverified Ge'ez OCR - Source Pages)",
+      "name": "Second Book of Covenant", "edition_notice": "Unverified Ge'ez OCR - Source Pages",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
@@ -2940,7 +2940,7 @@
     {
       "position": 95,
       "code": "ECLEM",
-      "name": "Ethiopic Clement (Unverified English Research Edition)",
+      "name": "Ethiopic Clement", "edition_notice": "Unverified English Research Edition",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
@@ -3037,7 +3037,7 @@
     {
       "position": 96,
       "code": "EDID",
-      "name": "Ethiopic Didascalia (Provisional OCR)",
+      "name": "Ethiopic Didascalia",
       "section": "Supplemental Historical Scriptures",
       "chapters": [
         1,
