@@ -1,0 +1,16 @@
+{
+  "source_sha256": "f095f1d100e76219047eebf96ee213e1285e4dd98231a09b61e656cee26e9f99",
+  "source_pages": 48,
+  "counts": {
+    "articles": 9,
+    "commandments": 9,
+    "courses": 9
+  },
+  "gases_status": "pending separate source",
+  "files": {
+    "articles.json": "8291ba5961df7f442c8076c1315e1a723789cdc4cfc2e30add453690c328e71b",
+    "commandments.json": "7516793e8f50e0e763fcca14a7ce88dd612b604f1a7564d10aa31bbe81090ccf",
+    "courses.json": "ccb1d3c6797953439446c84e74bb4fef3287ce1795e692716dc8e308199bd911",
+    "syllabus_pages.json": "a40b95ae3d143f670042a77a0ed6c1991b8a7903bad1889485b4ef6d7d61cab6"
+  }
+}

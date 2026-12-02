@@ -1,0 +1,10 @@
+{
+  "status": "Draft for founder review",
+  "teachings": 9,
+  "lessons": 9,
+  "questions": 45,
+  "files": {
+    "temple_teachings.json": "28AB2930F6D3EC95BE2271D9DBF9AFC67DF1FD9F271FF91A7510391531F28553",
+    "temple_lessons.json": "8368C57435589AED167F89762AABC4E282C877620F2B107E573C5BA5AA72BBEC"
+  }
+}

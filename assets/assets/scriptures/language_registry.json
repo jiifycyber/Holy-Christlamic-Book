@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0.0",
+  "default_bible_language": "en",
+  "default_quran_language": "en",
+  "independent_language_selection": true,
+  "preserve_original_arabic": true,
+  "languages": [
+    {
+      "code": "en",
+      "english_name": "English",
+      "native_name": "English",
+      "direction": "ltr",
+      "bible_status": "existing_partial",
+      "quran_status": "existing"
+    },
+    {
+      "code": "es",
+      "english_name": "Spanish",
+      "native_name": "Español",
+      "direction": "ltr",
+      "bible_status": "pending",
+      "quran_status": "pending"
+    },
+    {
+      "code": "ar",
+      "english_name": "Arabic",
+      "native_name": "العربية",
+      "direction": "rtl",
+      "bible_status": "pending",
+      "quran_status": "existing"
+    },
+    {
+      "code": "fr",
+      "english_name": "French",
+      "native_name": "Français",
+      "direction": "ltr",
+      "bible_status": "pending",
+      "quran_status": "pending"
+    },
+    {
+      "code": "pt",
+      "english_name": "Portuguese",
+      "native_name": "Português",
+      "direction": "ltr",
+      "bible_status": "pending",
+      "quran_status": "pending"
+    },
+    {
+      "code": "am",
+      "english_name": "Amharic",
+      "native_name": "አማርኛ",
+      "direction": "ltr",
+      "bible_status": "pending",
+      "quran_status": "pending"
+    },
+    {
+      "code": "sw",
+      "english_name": "Swahili",
+      "native_name": "Kiswahili",
+      "direction": "ltr",
+      "bible_status": "pending",
+      "quran_status": "pending"
+    },
+    {
+      "code": "he",
+      "english_name": "Hebrew",
+      "native_name": "עברית",
+      "direction": "rtl",
+      "bible_status": "pending",
+      "quran_status": "pending"
+    },
+    {
+      "code": "zh",
+      "english_name": "Chinese",
+      "native_name": "中文",
+      "direction": "ltr",
+      "bible_status": "pending",
+      "quran_status": "pending"
+    },
+    {
+      "code": "hi",
+      "english_name": "Hindi",
+      "native_name": "हिन्दी",
+      "direction": "ltr",
+      "bible_status": "pending",
+      "quran_status": "pending"
+    },
+    {
+      "code": "gez",
+      "english_name": "Geez",
+      "native_name": "ግዕዝ",
+      "direction": "ltr",
+      "bible_status": "existing_partial",
+      "quran_status": "pending"
+    }
+  ],
+  "translation_editions": [],
+  "public_release": false
+}

@@ -1,0 +1,125 @@
+{
+    "title":  "Nine Metaphysical Essences",
+    "status":  "Founder-approved teaching terminology",
+    "source":  "The Nine Metaphysical Essences of the Spiritual Human - Ancient Christlam artwork",
+    "description":  "Religious and metaphysical teachings, not physical gas classifications",
+    "entries":  [
+                    {
+                        "id":  "essences_1",
+                        "title":  "1. Primordial Essence",
+                        "paragraphs":  [
+                                           "The Origin of Spiritual Existence"
+                                       ],
+                        "source_pages":  [
+                                             28,
+                                             29
+                                         ],
+                        "source_type":  "Ancient Christlam original artwork",
+                        "related_course_id":  "courses_1"
+                    },
+                    {
+                        "id":  "essences_2",
+                        "title":  "2. Divine Light",
+                        "paragraphs":  [
+                                           "Spiritual Illumination, Knowledge \u0026 Truth"
+                                       ],
+                        "source_pages":  [
+                                             30,
+                                             31
+                                         ],
+                        "source_type":  "Ancient Christlam original artwork",
+                        "related_course_id":  "courses_2"
+                    },
+                    {
+                        "id":  "essences_3",
+                        "title":  "3. Vital Essence",
+                        "paragraphs":  [
+                                           "The Sacred Principle of Life, Energy \u0026 Vitality"
+                                       ],
+                        "source_pages":  [
+                                             32,
+                                             33
+                                         ],
+                        "source_type":  "Ancient Christlam original artwork",
+                        "related_course_id":  "courses_3"
+                    },
+                    {
+                        "id":  "essences_4",
+                        "title":  "4. Spiritual Identity",
+                        "paragraphs":  [
+                                           "The True Nature of the Soul Beyond the Flesh"
+                                       ],
+                        "source_pages":  [
+                                             34,
+                                             35
+                                         ],
+                        "source_type":  "Ancient Christlam original artwork",
+                        "related_course_id":  "courses_4"
+                    },
+                    {
+                        "id":  "essences_5",
+                        "title":  "5. Vibrational Essence",
+                        "paragraphs":  [
+                                           "Movement, Frequency, Harmony \u0026 Resonance"
+                                       ],
+                        "source_pages":  [
+                                             36,
+                                             37
+                                         ],
+                        "source_type":  "Ancient Christlam original artwork",
+                        "related_course_id":  "courses_5"
+                    },
+                    {
+                        "id":  "essences_6",
+                        "title":  "6. Conscious Essence",
+                        "paragraphs":  [
+                                           "Awareness, Perception, Understanding \u0026 Discernment"
+                                       ],
+                        "source_pages":  [
+                                             38,
+                                             39
+                                         ],
+                        "source_type":  "Ancient Christlam original artwork",
+                        "related_course_id":  "courses_6"
+                    },
+                    {
+                        "id":  "essences_7",
+                        "title":  "7. Spiritual Fire",
+                        "paragraphs":  [
+                                           "Purification, Transformation \u0026 Renewal"
+                                       ],
+                        "source_pages":  [
+                                             40,
+                                             41
+                                         ],
+                        "source_type":  "Ancient Christlam original artwork",
+                        "related_course_id":  "courses_7"
+                    },
+                    {
+                        "id":  "essences_8",
+                        "title":  "8. Divine Breath",
+                        "paragraphs":  [
+                                           "The Sacred Breath of Life \u0026 Connection to the Creator"
+                                       ],
+                        "source_pages":  [
+                                             42,
+                                             43
+                                         ],
+                        "source_type":  "Ancient Christlam original artwork",
+                        "related_course_id":  "courses_8"
+                    },
+                    {
+                        "id":  "essences_9",
+                        "title":  "9. Eternal Essence",
+                        "paragraphs":  [
+                                           "Everlasting Existence, Continuity \u0026 Life Beyond the Flesh"
+                                       ],
+                        "source_pages":  [
+                                             44,
+                                             45
+                                         ],
+                        "source_type":  "Ancient Christlam original artwork",
+                        "related_course_id":  "courses_9"
+                    }
+                ]
+}

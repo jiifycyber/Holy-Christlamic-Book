@@ -1,0 +1,53 @@
+{
+    "schema_version":  1,
+    "collections":  [
+                        {
+                            "id":  "constitution",
+                            "title":  "United States Constitution",
+                            "file":  "constitution.json",
+                            "entries":  37,
+                            "sha256":  "7e79e25e5d7a760790ef5c722c70587a405134c6347f67b53bc84d57d09446f3",
+                            "legal_entries":  35,
+                            "editorial_entries":  2
+                        },
+                        {
+                            "id":  "human_rights",
+                            "title":  "Universal Declaration of Human Rights",
+                            "file":  "human_rights.json",
+                            "entries":  33,
+                            "sha256":  "e35ffbeac6f4429e654fda23b49a5cb2ac02249c328527775af607b272bbf299",
+                            "legal_entries":  31,
+                            "editorial_entries":  2
+                        }
+                    ],
+    "sources":  [
+                    {
+                        "document":  "us_constitution",
+                        "url":  "https://www.archives.gov/founding-docs/constitution-transcript",
+                        "sha256":  "e608a7df91319bb78a019ab3efa3d02fc20bfc7a8adea45b53bec8ab8ee4908f"
+                    },
+                    {
+                        "document":  "bill_of_rights",
+                        "url":  "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+                        "sha256":  "9b931f73c0445005c1cf416037aab87551ba24f01ef68f909006c6571f608e23"
+                    },
+                    {
+                        "document":  "amendments_11_27",
+                        "url":  "https://www.archives.gov/founding-docs/amendments-11-27",
+                        "sha256":  "44b71e3d7ea896521b6463ce3f4e8999ede0b4b31c0b52aec11bcff8eb4891e8"
+                    },
+                    {
+                        "document":  "udhr",
+                        "url":  "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+                        "sha256":  "213dd43ad049312d973ca704c8e8f13f647f659b0dd0006557a0ff5c8595e65d"
+                    }
+                ],
+    "pending_documents":  [
+                              "Ancient Christlam Constitution",
+                              "International Covenant on Civil and Political Rights",
+                              "International Covenant on Economic, Social and Cultural Rights"
+                          ],
+    "total_pages":  70,
+    "total_legal_entries":  66,
+    "total_editorial_entries":  4
+}
